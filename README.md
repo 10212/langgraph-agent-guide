@@ -1,4 +1,4 @@
-﻿# 🧭 LangGraph Agent 开发入门指南
+﻿# LangGraph Agent 开发入门指南
 
 基于 Python LangGraph 的渐进式 Agent 开发教程，从零到一掌握 Agent 构建能力。
 
@@ -6,35 +6,33 @@
 
 本项目通过 **12 个循序渐进的章节**，带你从最简单的单节点图出发，逐步掌握 LangGraph 的核心概念和实战能力。每一章聚焦一个主题，代码可独立运行，配有中文概念讲解和预期输出。
 
-`
-难度曲线：入门 ████████░░░░░░░░ 进阶 → 高级 → 实战
-`
+> 难度曲线：入门 ████████░░░░░░░░ 进阶 → 高级 → 实战
 
 ## 快速开始
 
 ### 1. 安装依赖
 
-``bash
+```bash
 cd langgraph-agent-guide
 pip install -r requirements.txt
-``
+```
 
 ### 2. 配置 API Key
 
-``bash
+```bash
 cp .env.example .env
 # 编辑 .env，填入你的 OpenAI API Key
 # OPENAI_API_KEY=sk-your-key-here
-``
+```
 
 ### 3. 运行任意章节
 
-``bash
+```bash
 cd ch01_hello_langgraph
 python main.py
-``
+```
 
-默认使用 gpt-4o-mini 模型，可在 .env 中通过 OPENAI_MODEL 覆盖。
+默认使用 `gpt-4o-mini` 模型，可在 `.env` 中通过 `OPENAI_MODEL` 覆盖。
 
 ## 章节目录
 
@@ -72,7 +70,7 @@ python main.py
 
 ## 章节关系图
 
-``mermaid
+```mermaid
 graph TD
     Ch01[Ch01 Hello LangGraph] --> Ch02[Ch02 State 管理]
     Ch02 --> Ch03[Ch03 条件路由]
@@ -91,11 +89,11 @@ graph TD
     style Ch05 fill:#FF9800,color:white
     style Ch10 fill:#F44336,color:white
     style Ch12 fill:#9C27B0,color:white
-``
+```
 
 ## 项目结构
 
-`
+```
 langgraph-agent-guide/
 ├── README.md                  ← 你在这里
 ├── requirements.txt
@@ -115,7 +113,7 @@ langgraph-agent-guide/
     ├── main.py
     └── sample_docs/
         └── langgraph_intro.txt
-``
+```
 
 ## 学习建议
 
